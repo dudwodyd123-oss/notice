@@ -3503,40 +3503,6 @@
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1509643"
   },
   {
-   "author": "종합교원양성센터",
-   "baseline": 0,
-   "category": "",
-   "first_seen": "2026-11-21T11:38:49+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
-   "post_id": "1512067",
-   "posted_at": "2026-11-09",
-   "posted_on": "2026-11-09",
-   "site_key": "95390426e921",
-   "site_name": "부산대학교",
-   "title": "[부산대-부산교대-AIEDAP-에듀테크소프트랩] 「제3회 AI·디지털 융합 교육...",
-   "uid": "95390426e921:1512067",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512067"
-  },
-  {
-   "author": "지역사회혁신실",
-   "baseline": 0,
-   "category": "",
-   "first_seen": "2026-11-21T03:25:03+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
-   "post_id": "1512068",
-   "posted_at": "2026-11-10",
-   "posted_on": "2026-11-10",
-   "site_key": "95390426e921",
-   "site_name": "부산대학교",
-   "title": "[앵커사업] 2026-2 글로벌 스타트업 인큐베이터 실리콘밸리 편 학생모집 공고...",
-   "uid": "95390426e921:1512068",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512068"
-  },
-  {
    "author": "학생과",
    "baseline": 0,
    "category": "",
@@ -4572,6 +4538,23 @@
    "title": "[학생과] 2026학년도 제5기 Arise PNU 글로벌 사회공헌단 참여자 추가...",
    "uid": "95390426e921:1512503",
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512503"
+  },
+  {
+   "author": "한국민족문화연구소",
+   "baseline": 0,
+   "category": "",
+   "first_seen": "2026-11-29T02:33:32+00:00",
+   "muted": 0,
+   "notified": 1,
+   "pinned": 0,
+   "post_id": "1512505",
+   "posted_at": "2026-11-29",
+   "posted_on": "2026-11-29",
+   "site_key": "95390426e921",
+   "site_name": "부산대학교",
+   "title": "[한국민족문화연구소] [학술심포지엄] 크리틱/방법으로서 부산",
+   "uid": "95390426e921:1512505",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512505"
   },
   {
    "author": "산학협력단 관리자",
@@ -5704,27 +5687,27 @@
    "site_key": "0e920dac2b3c"
   },
   {
-   "fail_since": "",
+   "fail_since": "2026-11-29T02:33:13+00:00",
    "last_alert": "",
-   "last_error": "",
+   "last_error": "https://cse.pusan.ac.kr/bbs/cse/2056/artclList.do 가져오기 실패: 503 Server Error: Service Unavailable for url: https://cse.pusan.ac.kr/bbs/cse/2056/artclList.do",
    "site_key": "10062ffd1f9d"
   },
   {
-   "fail_since": "",
+   "fail_since": "2026-11-29T02:33:23+00:00",
    "last_alert": "",
-   "last_error": "",
+   "last_error": "https://cse.pusan.ac.kr/bbs/cse/2052/artclList.do 가져오기 실패: 503 Server Error: Service Unavailable for url: https://cse.pusan.ac.kr/bbs/cse/2052/artclList.do",
    "site_key": "32530b1606ef"
   },
   {
-   "fail_since": "",
+   "fail_since": "2026-11-29T02:33:08+00:00",
    "last_alert": "",
-   "last_error": "",
+   "last_error": "https://cse.pusan.ac.kr/bbs/cse/2055/artclList.do 가져오기 실패: 503 Server Error: Service Unavailable for url: https://cse.pusan.ac.kr/bbs/cse/2055/artclList.do",
    "site_key": "374945f5c2db"
   },
   {
-   "fail_since": "",
+   "fail_since": "2026-11-29T02:33:18+00:00",
    "last_alert": "",
-   "last_error": "",
+   "last_error": "https://cse.pusan.ac.kr/bbs/cse/2060/artclList.do 가져오기 실패: 503 Server Error: Service Unavailable for url: https://cse.pusan.ac.kr/bbs/cse/2060/artclList.do",
    "site_key": "488205947b84"
   },
   {
@@ -5752,9 +5735,9 @@
    "site_key": "716a7db65e89"
   },
   {
-   "fail_since": "",
+   "fail_since": "2026-11-29T02:33:44+00:00",
    "last_alert": "",
-   "last_error": "",
+   "last_error": "https://cse.pusan.ac.kr/bbs/cse/2064/artclList.do 가져오기 실패: 503 Server Error: Service Unavailable for url: https://cse.pusan.ac.kr/bbs/cse/2064/artclList.do",
    "site_key": "7e4c933f44ff"
   },
   {
@@ -5770,9 +5753,9 @@
    "site_key": "9872521de15b"
   },
   {
-   "fail_since": "",
+   "fail_since": "2026-11-29T02:33:28+00:00",
    "last_alert": "",
-   "last_error": "",
+   "last_error": "https://cse.pusan.ac.kr/bbs/cse/2061/artclList.do 가져오기 실패: 503 Server Error: Service Unavailable for url: https://cse.pusan.ac.kr/bbs/cse/2061/artclList.do",
    "site_key": "9a9cc23bc9b6"
   },
   {
@@ -5782,9 +5765,9 @@
    "site_key": "aa28cd59ae6d"
   },
   {
-   "fail_since": "",
+   "fail_since": "2026-11-29T02:33:39+00:00",
    "last_alert": "",
-   "last_error": "",
+   "last_error": "403 Client Error: Forbidden for url: https://lib.pusan.ac.kr/pyxis-api/1/bulletin-boards/2/bulletins?nameOption=&onlyWriter=false&onlyNoticableBulletin=true&max=30",
    "site_key": "ca53af7720c5"
   },
   {
