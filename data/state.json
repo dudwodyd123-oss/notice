@@ -3282,6 +3282,23 @@
    "url": "https://plato.pusan.ac.kr/mod/ubboard/article.php?keyfield&keyword&listsize=15&page=1&categoryid&bwid=91850&id=2624"
   },
   {
+   "author": "사이트관리자",
+   "baseline": 0,
+   "category": "",
+   "first_seen": "2026-12-09T00:55:24+00:00",
+   "muted": 0,
+   "notified": 1,
+   "pinned": 1,
+   "post_id": "92910",
+   "posted_at": "2026-12-09",
+   "posted_on": "2026-12-09",
+   "site_key": "716a7db65e89",
+   "site_name": "PLATO",
+   "title": "[AX·정보화혁신본부] PLATO 보안 업데이트 적용을 위한 시스템 점검 안내 (12/10 17:30~)",
+   "uid": "716a7db65e89:92910",
+   "url": "https://plato.pusan.ac.kr/mod/ubboard/article.php?keyfield&keyword&listsize=15&page=1&categoryid&bwid=92910&id=2624"
+  },
+  {
    "author": "황 * 경",
    "baseline": 1,
    "category": "",
@@ -4047,23 +4064,6 @@
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512557"
   },
   {
-   "author": "학부대학행정실",
-   "baseline": 0,
-   "category": "",
-   "first_seen": "2026-12-01T12:07:39+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
-   "post_id": "1512563",
-   "posted_at": "2026-12-01",
-   "posted_on": "2026-12-01",
-   "site_key": "95390426e921",
-   "site_name": "부산대학교",
-   "title": "(마감임박) 오라클 AI 스타트업 부트캠프 부산 2기 모집 안내",
-   "uid": "95390426e921:1512563",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512563"
-  },
-  {
    "author": "학생과",
    "baseline": 0,
    "category": "",
@@ -4079,23 +4079,6 @@
    "title": "[(주)인공지능팩토리] 2026 비 마이 에이전트(Be My Agent) 공모전...",
    "uid": "95390426e921:1512569",
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512569"
-  },
-  {
-   "author": "학생과",
-   "baseline": 0,
-   "category": "",
-   "first_seen": "2026-12-01T12:07:39+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
-   "post_id": "1512586",
-   "posted_at": "2026-12-01",
-   "posted_on": "2026-12-01",
-   "site_key": "95390426e921",
-   "site_name": "부산대학교",
-   "title": "[사단법인 국제이스포츠연맹] 2026 부산 이스포츠 시티 포럼 개최 안내",
-   "uid": "95390426e921:1512586",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512586"
   },
   {
    "author": "학생과",
