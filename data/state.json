@@ -3952,23 +3952,6 @@
    "muted": 0,
    "notified": 1,
    "pinned": 0,
-   "post_id": "1512657",
-   "posted_at": "2026-12-07",
-   "posted_on": "2026-12-07",
-   "site_key": "95390426e921",
-   "site_name": "부산대학교",
-   "title": "[부산 경찰청] 2027년 부산경찰 치안정책설문조사 안내",
-   "uid": "95390426e921:1512657",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512657"
-  },
-  {
-   "author": "학생과",
-   "baseline": 0,
-   "category": "",
-   "first_seen": "2026-12-07T02:48:43+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
    "post_id": "1512660",
    "posted_at": "2026-12-07",
    "posted_on": "2026-12-07",
@@ -5341,6 +5324,23 @@
   {
    "author": "",
    "baseline": 0,
+   "category": "일반",
+   "first_seen": "2026-12-17T16:51:11+00:00",
+   "muted": 0,
+   "notified": 1,
+   "pinned": 1,
+   "post_id": "6lr8p4nbhddmcz2k",
+   "posted_at": "2026-12-17",
+   "posted_on": "2026-12-17",
+   "site_key": "ca53af7720c5",
+   "site_name": "도서관",
+   "title": "[임시 휴관] 2026년 12월 중앙도서관 임시 휴관 안내(12. 16. ~ 12. 28.)",
+   "uid": "ca53af7720c5:6lr8p4nbhddmcz2k",
+   "url": "https://lib.pusan.ac.kr/guide/notice/6lr8p4nbhddmcz2k"
+  },
+  {
+   "author": "",
+   "baseline": 0,
    "category": "학술DB",
    "first_seen": "2026-12-08T02:53:26+00:00",
    "muted": 0,
@@ -5413,7 +5413,7 @@
    "first_seen": "2026-12-10T03:31:38+00:00",
    "muted": 1,
    "notified": 0,
-   "pinned": 1,
+   "pinned": 0,
    "post_id": "flac3gxk5v4qa2x1",
    "posted_at": "2026-12-08",
    "posted_on": "2026-12-08",
@@ -5558,23 +5558,6 @@
    "title": "[부산캠퍼스] 2026학년도 2학기 노션(Notion) 이용교육 안내 (12월)",
    "uid": "ca53af7720c5:l7y89puqv6lf120o",
    "url": "https://lib.pusan.ac.kr/guide/notice/l7y89puqv6lf120o"
-  },
-  {
-   "author": "",
-   "baseline": 0,
-   "category": "일반",
-   "first_seen": "2026-11-18T00:27:46+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 1,
-   "post_id": "lgdxkdnw8z9s7ght",
-   "posted_at": "2026-11-18",
-   "posted_on": "2026-11-18",
-   "site_key": "ca53af7720c5",
-   "site_name": "도서관",
-   "title": "[휴관] 2026년 12월 중앙도서관 임시 휴관 안내(12. 16. ~ 12. 28.)",
-   "uid": "ca53af7720c5:lgdxkdnw8z9s7ght",
-   "url": "https://lib.pusan.ac.kr/guide/notice/lgdxkdnw8z9s7ght"
   },
   {
    "author": "",
@@ -5952,9 +5935,9 @@
    "site_key": "aa28cd59ae6d"
   },
   {
-   "fail_since": "2026-12-17T10:25:06+00:00",
+   "fail_since": "",
    "last_alert": "",
-   "last_error": "403 Client Error: Forbidden for url: https://lib.pusan.ac.kr/pyxis-api/1/bulletin-boards/2/bulletins?nameOption=&onlyWriter=false&onlyNoticableBulletin=true&max=30",
+   "last_error": "",
    "site_key": "ca53af7720c5"
   },
   {
