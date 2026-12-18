@@ -5796,9 +5796,9 @@
    "site_key": "488205947b84"
   },
   {
-   "fail_since": "",
+   "fail_since": "2026-12-18T21:50:03+00:00",
    "last_alert": "",
-   "last_error": "",
+   "last_error": "https://job.pusan.ac.kr/ko/notice/notice/list/1 가져오기 실패: HTTPSConnectionPool(host='job.pusan.ac.kr', port=443): Read timed out. (read timeout=20)",
    "site_key": "51f3de4349e0"
   },
   {
@@ -5850,9 +5850,9 @@
    "site_key": "aa28cd59ae6d"
   },
   {
-   "fail_since": "2026-12-18T17:50:09+00:00",
+   "fail_since": "",
    "last_alert": "",
-   "last_error": "403 Client Error: Forbidden for url: https://lib.pusan.ac.kr/pyxis-api/1/bulletin-boards/2/bulletins?nameOption=&onlyWriter=false&onlyNoticableBulletin=true&max=30",
+   "last_error": "",
    "site_key": "ca53af7720c5"
   },
   {
