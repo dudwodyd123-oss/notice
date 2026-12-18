@@ -1776,23 +1776,6 @@
    "muted": 0,
    "notified": 1,
    "pinned": 0,
-   "post_id": "204638",
-   "posted_at": "2026-11-23",
-   "posted_on": "2026-11-23",
-   "site_key": "51f3de4349e0",
-   "site_name": "학생성공개발원",
-   "title": "[국민건강보험공단] 「건강보험을 RE:BOOM 하라!」 공모전 학생 참여 안",
-   "uid": "51f3de4349e0:204638",
-   "url": "https://job.pusan.ac.kr/ko/notice/notice/view/204638?p=2"
-  },
-  {
-   "author": "",
-   "baseline": 0,
-   "category": "",
-   "first_seen": "2026-11-23T09:40:27+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
    "post_id": "204639",
    "posted_at": "2026-11-23",
    "posted_on": "2026-11-23",
@@ -2583,6 +2566,23 @@
    "title": "[학생성공개발원] 2026학년도 동계 글로벌 비즈니스 영어 역량강화 프로그램 1차 서류전형 결과 및 2차 면접전형 안내",
    "uid": "51f3de4349e0:204699",
    "url": "https://job.pusan.ac.kr/ko/notice/notice/view/204699?p=1"
+  },
+  {
+   "author": "",
+   "baseline": 0,
+   "category": "",
+   "first_seen": "2026-12-18T12:26:04+00:00",
+   "muted": 0,
+   "notified": 1,
+   "pinned": 1,
+   "post_id": "204700",
+   "posted_at": "2026-12-18",
+   "posted_on": "2026-12-18",
+   "site_key": "51f3de4349e0",
+   "site_name": "학생성공개발원",
+   "title": "[재학생맞춤형고용서비스]'한국사능력검정시험 1급' 프로그램 모집",
+   "uid": "51f3de4349e0:204700",
+   "url": "https://job.pusan.ac.kr/ko/notice/notice/view/204700?p=1"
   },
   {
    "author": "",
@@ -3605,23 +3605,6 @@
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&page=3&mode=view&mgr_seq=3&board_seq=1512448"
   },
   {
-   "author": "국제협력실",
-   "baseline": 0,
-   "category": "",
-   "first_seen": "2026-11-25T10:20:47+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
-   "post_id": "1512456",
-   "posted_at": "2026-11-25",
-   "posted_on": "2026-11-25",
-   "site_key": "95390426e921",
-   "site_name": "부산대학교",
-   "title": "[국제처][기관토플] 2026학년도 기관토플(토플ITP)시험 시행 계획 안내(4...",
-   "uid": "95390426e921:1512456",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512456"
-  },
-  {
    "author": "언어교육원 행정실",
    "baseline": 0,
    "category": "",
@@ -3688,23 +3671,6 @@
    "title": "[학생성공개발원.현장실습지원센터] 2026학년도 동계 글로벌 현장실무 프로젝트 ...",
    "uid": "95390426e921:1512518",
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512518"
-  },
-  {
-   "author": "도서관 정보운영과",
-   "baseline": 0,
-   "category": "",
-   "first_seen": "2026-11-30T10:28:48+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
-   "post_id": "1512541",
-   "posted_at": "2026-11-30",
-   "posted_on": "2026-11-30",
-   "site_key": "95390426e921",
-   "site_name": "부산대학교",
-   "title": "[도서관] 2026학년도 2학기 노션(Notion) 이용교육 안내 (12월)",
-   "uid": "95390426e921:1512541",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512541"
   },
   {
    "author": "학생과",
@@ -4589,6 +4555,40 @@
    "title": "[앵커사업단] 2026학년도 하반기 파워반도체 공유대학 모집 안내(1차) 소재트...",
    "uid": "95390426e921:1512928",
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512928"
+  },
+  {
+   "author": "효원상담원",
+   "baseline": 0,
+   "category": "",
+   "first_seen": "2026-12-18T12:25:50+00:00",
+   "muted": 0,
+   "notified": 1,
+   "pinned": 0,
+   "post_id": "1512932",
+   "posted_at": "2026-12-18",
+   "posted_on": "2026-12-18",
+   "site_key": "95390426e921",
+   "site_name": "부산대학교",
+   "title": "[효원상담원] 27년도를 준비하며, 주제별 집단상담 안내드립니다.",
+   "uid": "95390426e921:1512932",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512932"
+  },
+  {
+   "author": "미래신산업실",
+   "baseline": 0,
+   "category": "",
+   "first_seen": "2026-12-18T12:25:50+00:00",
+   "muted": 0,
+   "notified": 1,
+   "pinned": 0,
+   "post_id": "1512939",
+   "posted_at": "2026-12-18",
+   "posted_on": "2026-12-18",
+   "site_key": "95390426e921",
+   "site_name": "부산대학교",
+   "title": "[반특대/앵커] 제4회 PNU 반도체 윈터스쿨 안내(참가신청~12/29)",
+   "uid": "95390426e921:1512939",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512939"
   },
   {
    "author": "산학협력단 관리자",
@@ -5850,9 +5850,9 @@
    "site_key": "aa28cd59ae6d"
   },
   {
-   "fail_since": "2026-12-18T05:49:02+00:00",
+   "fail_since": "",
    "last_alert": "",
-   "last_error": "403 Client Error: Forbidden for url: https://lib.pusan.ac.kr/pyxis-api/1/bulletin-boards/2/bulletins?nameOption=&onlyWriter=false&onlyNoticableBulletin=true&max=30",
+   "last_error": "",
    "site_key": "ca53af7720c5"
   },
   {
