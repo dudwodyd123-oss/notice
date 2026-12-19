@@ -1738,23 +1738,6 @@
    "author": "",
    "baseline": 0,
    "category": "",
-   "first_seen": "2026-11-23T01:30:27+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 1,
-   "post_id": "204629",
-   "posted_at": "2026-11-23",
-   "posted_on": "2026-11-23",
-   "site_key": "51f3de4349e0",
-   "site_name": "학생성공개발원",
-   "title": "[★모집 12/1~12/20] 2026학년도 2차 진로부트캠프(온라인) 모집 안내",
-   "uid": "51f3de4349e0:204629",
-   "url": "https://job.pusan.ac.kr/ko/notice/notice/view/204629?p=1"
-  },
-  {
-   "author": "",
-   "baseline": 0,
-   "category": "",
    "first_seen": "2026-11-23T09:40:27+00:00",
    "muted": 0,
    "notified": 1,
@@ -5711,9 +5694,9 @@
    "site_key": "488205947b84"
   },
   {
-   "fail_since": "2026-12-18T21:50:03+00:00",
+   "fail_since": "",
    "last_alert": "",
-   "last_error": "https://job.pusan.ac.kr/ko/notice/notice/list/1 가져오기 실패: HTTPSConnectionPool(host='job.pusan.ac.kr', port=443): Read timed out. (read timeout=20)",
+   "last_error": "",
    "site_key": "51f3de4349e0"
   },
   {
