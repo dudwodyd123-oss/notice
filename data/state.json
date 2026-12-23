@@ -2806,6 +2806,23 @@
    "url": "https://onestop.pusan.ac.kr/page?menuCD=000000000000386&mode=DETAIL&seq=2253"
   },
   {
+   "author": "관리자",
+   "baseline": 0,
+   "category": "",
+   "first_seen": "2026-12-23T08:46:24+00:00",
+   "muted": 0,
+   "notified": 1,
+   "pinned": 0,
+   "post_id": "2254",
+   "posted_at": "2026-12-23",
+   "posted_on": "2026-12-23",
+   "site_key": "6c85bb222b01",
+   "site_name": "학생지원시스템",
+   "title": "[장학](재)부산진구장학회 제31회(2027년도) 일반장학생 선발계획 안내",
+   "uid": "6c85bb222b01:2254",
+   "url": "https://onestop.pusan.ac.kr/page?menuCD=000000000000386&mode=DETAIL&seq=2254"
+  },
+  {
    "author": "에듀테크센터",
    "baseline": 0,
    "category": "",
@@ -3741,23 +3758,6 @@
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512709"
   },
   {
-   "author": "학사과",
-   "baseline": 0,
-   "category": "",
-   "first_seen": "2026-12-09T12:33:43+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
-   "post_id": "1512716",
-   "posted_at": "2026-12-09",
-   "posted_on": "2026-12-09",
-   "site_key": "95390426e921",
-   "site_name": "부산대학교",
-   "title": "2026학년도 겨울 계절수업 및 도약수업 등록금 납부, 수강취소 안내",
-   "uid": "95390426e921:1512716",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512716"
-  },
-  {
    "author": "인권센터",
    "baseline": 0,
    "category": "",
@@ -4470,6 +4470,74 @@
    "title": "현역 모집병 모집 계획 알림(2027년 1월)",
    "uid": "95390426e921:1513021",
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513021"
+  },
+  {
+   "author": "학생과",
+   "baseline": 0,
+   "category": "",
+   "first_seen": "2026-12-23T08:37:10+00:00",
+   "muted": 0,
+   "notified": 1,
+   "pinned": 0,
+   "post_id": "1513028",
+   "posted_at": "2026-12-23",
+   "posted_on": "2026-12-23",
+   "site_key": "95390426e921",
+   "site_name": "부산대학교",
+   "title": "[과학기술정보통신부] AI로 과학 문제에 도전하세요! ASK 2027 참가자 모...",
+   "uid": "95390426e921:1513028",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513028"
+  },
+  {
+   "author": "학생과",
+   "baseline": 0,
+   "category": "",
+   "first_seen": "2026-12-23T08:37:10+00:00",
+   "muted": 0,
+   "notified": 1,
+   "pinned": 0,
+   "post_id": "1513031",
+   "posted_at": "2026-12-23",
+   "posted_on": "2026-12-23",
+   "site_key": "95390426e921",
+   "site_name": "부산대학교",
+   "title": "[제이에이코리아] EY한영-JA Growth to Professional 20...",
+   "uid": "95390426e921:1513031",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513031"
+  },
+  {
+   "author": "학생과",
+   "baseline": 0,
+   "category": "",
+   "first_seen": "2026-12-23T08:37:10+00:00",
+   "muted": 0,
+   "notified": 1,
+   "pinned": 0,
+   "post_id": "1513032",
+   "posted_at": "2026-12-23",
+   "posted_on": "2026-12-23",
+   "site_key": "95390426e921",
+   "site_name": "부산대학교",
+   "title": "[한국전력거래소] 2027년 1월 KPX교육원 전력산업 인력양성교육 수강신청 안내",
+   "uid": "95390426e921:1513032",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513032"
+  },
+  {
+   "author": "지역혁신역량교육연구센터",
+   "baseline": 0,
+   "category": "",
+   "first_seen": "2026-12-23T08:37:10+00:00",
+   "muted": 0,
+   "notified": 1,
+   "pinned": 0,
+   "post_id": "1513043",
+   "posted_at": "2026-12-23",
+   "posted_on": "2026-12-23",
+   "site_key": "95390426e921",
+   "site_name": "부산대학교",
+   "title": "[에듀테크ICC] 에듀테크 스케일업 데모데이 발표 기업 모집 및 참관 안내",
+   "uid": "95390426e921:1513043",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513043"
   },
   {
    "author": "산학협력단 관리자",
@@ -5677,9 +5745,9 @@
    "site_key": "488205947b84"
   },
   {
-   "fail_since": "",
+   "fail_since": "2026-12-23T08:38:27+00:00",
    "last_alert": "",
-   "last_error": "",
+   "last_error": "https://job.pusan.ac.kr/ko/notice/notice/list/1 가져오기 실패: HTTPSConnectionPool(host='job.pusan.ac.kr', port=443): Read timed out. (read timeout=20)",
    "site_key": "51f3de4349e0"
   },
   {
@@ -5737,9 +5805,9 @@
    "site_key": "ca53af7720c5"
   },
   {
-   "fail_since": "",
+   "fail_since": "2026-12-23T08:46:17+00:00",
    "last_alert": "",
-   "last_error": "",
+   "last_error": "글을 하나도 읽지 못했습니다 (사이트 구조가 바뀌었을 수 있음)",
    "site_key": "fe5b93177fd4"
   }
  ],
