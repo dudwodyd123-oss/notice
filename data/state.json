@@ -3707,23 +3707,6 @@
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512696"
   },
   {
-   "author": "대학원혁신실",
-   "baseline": 0,
-   "category": "",
-   "first_seen": "2026-12-08T14:09:54+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
-   "post_id": "1512709",
-   "posted_at": "2026-12-08",
-   "posted_on": "2026-12-08",
-   "site_key": "95390426e921",
-   "site_name": "부산대학교",
-   "title": "[대학원혁신실] 「생성형 AI 기반 학술문헌 관리와 연구 인사이트 탐색」 특강 ...",
-   "uid": "95390426e921:1512709",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512709"
-  },
-  {
    "author": "인권센터",
    "baseline": 0,
    "category": "",
@@ -5748,9 +5731,9 @@
    "site_key": "aa28cd59ae6d"
   },
   {
-   "fail_since": "2026-12-24T08:38:12+00:00",
+   "fail_since": "",
    "last_alert": "",
-   "last_error": "403 Client Error: Forbidden for url: https://lib.pusan.ac.kr/pyxis-api/1/bulletin-boards/2/bulletins?nameOption=&onlyWriter=false&onlyNoticableBulletin=true&max=30",
+   "last_error": "",
    "site_key": "ca53af7720c5"
   },
   {
