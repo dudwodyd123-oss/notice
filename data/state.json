@@ -3741,23 +3741,6 @@
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512755"
   },
   {
-   "author": "학생성공개발원행정실",
-   "baseline": 0,
-   "category": "",
-   "first_seen": "2026-12-11T09:38:27+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
-   "post_id": "1512761",
-   "posted_at": "2026-12-11",
-   "posted_on": "2026-12-11",
-   "site_key": "95390426e921",
-   "site_name": "부산대학교",
-   "title": "[학생성공개발원] 2026학년도 동계 한·일 대학생 공동 지역혁신 프로젝트 서류...",
-   "uid": "95390426e921:1512761",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512761"
-  },
-  {
    "author": "미래신산업실",
    "baseline": 0,
    "category": "",
@@ -5731,9 +5714,9 @@
    "site_key": "aa28cd59ae6d"
   },
   {
-   "fail_since": "2026-12-25T08:51:27+00:00",
+   "fail_since": "",
    "last_alert": "",
-   "last_error": "403 Client Error: Forbidden for url: https://lib.pusan.ac.kr/pyxis-api/1/bulletin-boards/2/bulletins?nameOption=&onlyWriter=false&onlyNoticableBulletin=true&max=30",
+   "last_error": "",
    "site_key": "ca53af7720c5"
   },
   {
