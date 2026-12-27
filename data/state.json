@@ -1738,23 +1738,6 @@
    "author": "",
    "baseline": 0,
    "category": "",
-   "first_seen": "2026-12-19T23:22:47+00:00",
-   "muted": 0,
-   "notified": 1,
-   "pinned": 0,
-   "post_id": "204638",
-   "posted_at": "2026-11-23",
-   "posted_on": "2026-11-23",
-   "site_key": "51f3de4349e0",
-   "site_name": "학생성공개발원",
-   "title": "[국민건강보험공단] 「건강보험을 RE:BOOM 하라!」 공모전 학생 참여 안",
-   "uid": "51f3de4349e0:204638",
-   "url": "https://job.pusan.ac.kr/ko/notice/notice/view/204638?p=3"
-  },
-  {
-   "author": "",
-   "baseline": 0,
-   "category": "",
    "first_seen": "2026-11-23T09:40:27+00:00",
    "muted": 0,
    "notified": 1,
@@ -5714,9 +5697,9 @@
    "site_key": "aa28cd59ae6d"
   },
   {
-   "fail_since": "",
+   "fail_since": "2026-12-27T02:24:07+00:00",
    "last_alert": "",
-   "last_error": "",
+   "last_error": "403 Client Error: Forbidden for url: https://lib.pusan.ac.kr/pyxis-api/1/bulletin-boards/2/bulletins?nameOption=&onlyWriter=false&onlyNoticableBulletin=true&max=30",
    "site_key": "ca53af7720c5"
   },
   {
